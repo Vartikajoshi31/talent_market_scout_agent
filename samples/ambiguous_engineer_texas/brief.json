@@ -1,0 +1,42 @@
+{
+  "role": "Software Engineer (Backend)",
+  "location": "Austin, TX",
+  "summary": "After clarifying the role to Backend Software Engineer in Austin, TX, the market shows active hiring across cloud and SaaS employers. Disclosed compensation clusters around competitive mid-to-senior bands, with Python, AWS, and PostgreSQL dominating.",
+  "insights": [
+    {
+      "dimension": "Demand & volume",
+      "finding": "35 unique postings found in Austin, TX over the last 30 days.",
+      "confidence": "High",
+      "evidence_count": 35
+    },
+    {
+      "dimension": "Compensation",
+      "finding": "Median disclosed annual pay is USD 145,000 (middle 50%: USD 125,000 - 168,000) across 18 postings.",
+      "confidence": "Medium",
+      "evidence_count": 18
+    },
+    {
+      "dimension": "Skills",
+      "finding": "Top requested skills: Python (26), AWS (22), PostgreSQL (19), Docker (17), Kubernetes (12).",
+      "confidence": "High",
+      "evidence_count": 35
+    }
+  ],
+  "recommendations": {
+    "suggested_title": "Backend Software Engineer (Python / AWS)",
+    "salary_band": "USD 130,000 - 165,000 / year",
+    "top_skills": ["Python", "AWS", "PostgreSQL", "Docker", "Kubernetes"]
+  },
+  "hiring_outlook": "Hard to fill",
+  "hiring_outlook_reason": "High competition for experienced cloud/backend engineers in Austin requires competitive base pay and fast interview loops.",
+  "run_notes": {
+    "questions_asked": [
+      "What type of engineer are you hiring (e.g., Software, Civil, Mechanical)?",
+      "Which city in Texas or remote arrangement should we target?"
+    ],
+    "answers_given": "Backend Software Engineer in Austin, TX, USD.",
+    "postings_analysed": 35,
+    "retries_used": 0,
+    "assumptions": ["Sample template output; run CLI with live API keys to populate from Adzuna."]
+  }
+}
